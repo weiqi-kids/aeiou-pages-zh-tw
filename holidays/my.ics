@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:馬來西亞
-X-WR-CALDESC:2026 年馬來西亞共有 16 天法定假日。 2027 年馬
- 來西亞共有 15 天法定假日。 2028 年馬來西亞共有 13 天法
- 定假日。
+X-WR-CALDESC:2026 年馬來西亞法定假日共放 18 天。 2027 年馬
+ 來西亞法定假日共放 17 天。 2028 年馬來西亞法定假日共
+ 放 15 天。
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

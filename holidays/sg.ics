@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:新加坡
-X-WR-CALDESC:2026 年新加坡共有 13 天法定假日。 2027 年新加
- 坡共有 11 天法定假日。 2028 年新加坡共有 11 天法定假日
+X-WR-CALDESC:2026 年新加坡法定假日共放 14 天。 2027 年新加
+ 坡法定假日共放 12 天。 2028 年新加坡法定假日共放 12 天
  。
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
